@@ -588,3 +588,23 @@ footer > a:last-child:hover {
 }
 
 
+
+.center-logo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    z-index: 5;
+    border: 3px solid #a855f7;
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.5);
+}
+
+.center-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
