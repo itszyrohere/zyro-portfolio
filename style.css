@@ -639,6 +639,7 @@ header nav a:hover::after {
 
 /* CUSTOM PURPLE MOUSE CURSOR */
 
+
 body {
     cursor: none;
 }
@@ -668,4 +669,6 @@ body {
     pointer-events: none;
     z-index: 999998;
     transform: translate(-50%, -50%);
+    transition: width 0.2s ease, height 0.2s ease;
 }
+
