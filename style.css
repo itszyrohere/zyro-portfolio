@@ -643,10 +643,6 @@ body {
     cursor: none;
 }
 
-a, button {
-    cursor: none;
-}
-
 .custom-cursor {
     width: 10px;
     height: 10px;
@@ -656,7 +652,7 @@ a, button {
     top: 0;
     left: 0;
     pointer-events: none;
-    z-index: 99999;
+    z-index: 999999;
     transform: translate(-50%, -50%);
     box-shadow: 0 0 10px #a855f7, 0 0 20px #a855f7;
 }
@@ -664,13 +660,12 @@ a, button {
 .cursor-glow {
     width: 35px;
     height: 35px;
-    border: 1px solid rgba(168, 85, 247, 0.7);
+    border: 2px solid #a855f7;
     border-radius: 50%;
     position: fixed;
     top: 0;
     left: 0;
     pointer-events: none;
-    z-index: 99998;
+    z-index: 999998;
     transform: translate(-50%, -50%);
-    transition: width 0.2s, height 0.2s;
 }
