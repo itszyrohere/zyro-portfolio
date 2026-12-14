@@ -672,3 +672,53 @@ body {
     transition: width 0.2s ease, height 0.2s ease;
 }
 
+
+
+
+
+
+
+
+
+
+/* PURPLE FLAME CURSOR AURA */
+
+.flame-particle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 999997;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #ffffff 0%,
+        #d8a4ff 20%,
+        #a855f7 45%,
+        #7e22ce 70%,
+        transparent 100%
+    );
+    box-shadow:
+        0 0 8px #a855f7,
+        0 0 16px #9333ea,
+        0 0 25px #7e22ce;
+    transform: translate(-50%, -50%);
+    animation: purpleFlame 0.65s ease-out forwards;
+}
+
+@keyframes purpleFlame {
+    0% {
+        opacity: 0.95;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    50% {
+        opacity: 0.65;
+        transform: translate(-50%, -65%) scale(1.5);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -100%) scale(0.1);
+    }
+}
