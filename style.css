@@ -560,3 +560,10 @@ footer > a:last-child:hover {
         transition-duration: 0.01ms !important;
     }
 }
+
+.hero-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
