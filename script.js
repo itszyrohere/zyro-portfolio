@@ -39,3 +39,37 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+
+
+
+
+/* PURPLE FLAME TRAIL */
+
+document.addEventListener("mousemove", (e) => {
+
+    // Create flame particles
+    for (let i = 0; i < 2; i++) {
+
+        const flame = document.createElement("div");
+        flame.className = "flame-particle";
+
+        // Small random movement
+        const offsetX = (Math.random() - 0.5) * 18;
+        const offsetY = (Math.random() - 0.5) * 18;
+
+        flame.style.left = (e.clientX + offsetX) + "px";
+        flame.style.top = (e.clientY + offsetY) + "px";
+
+        const size = 7 + Math.random() * 13;
+        flame.style.width = size + "px";
+        flame.style.height = size + "px";
+
+        document.body.appendChild(flame);
+
+        // Remove particle after animation
+        setTimeout(() => {
+            flame.remove();
+        }, 700);
+    }
+
+});
