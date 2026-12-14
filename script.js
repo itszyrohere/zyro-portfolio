@@ -1,24 +1,31 @@
 
-// ===================================
-// ZYRO — WEBSITE JAVASCRIPT
-// ===================================
+document.addEventListener("DOMContentLoaded", () => {
 
-// CUSTOM PURPLE MOUSE CURSOR
+    // PURPLE CUSTOM CURSOR
+    const cursor = document.querySelector(".custom-cursor");
+    const glow = document.querySelector(".cursor-glow");
 
-const cursor = document.querySelector(".custom-cursor");
-const glow = document.querySelector(".cursor-glow");
+    if (!cursor || !glow) return;
 
-if (cursor && glow) {
-    // Show and move cursor
+    // Start hidden until mouse moves
+    cursor.style.opacity = "0";
+    glow.style.opacity = "0";
+
     document.addEventListener("mousemove", (e) => {
-        cursor.style.left = e.clientX + "px";
-        cursor.style.top = e.clientY + "px";
+        const x = e.clientX;
+        const y = e.clientY;
 
-        glow.style.left = e.clientX + "px";
-        glow.style.top = e.clientY + "px";
+        cursor.style.left = `${x}px`;
+        cursor.style.top = `${y}px`;
+
+        glow.style.left = `${x}px`;
+        glow.style.top = `${y}px`;
+
+        cursor.style.opacity = "1";
+        glow.style.opacity = "1";
     });
 
-    // Enlarge glow over clickable elements
+    // Hover effect
     document.querySelectorAll("a, button").forEach((element) => {
         element.addEventListener("mouseenter", () => {
             glow.style.width = "55px";
@@ -30,21 +37,5 @@ if (cursor && glow) {
             glow.style.height = "35px";
         });
     });
-}
 
-// ===================================
-// SMOOTH SCROLLING
-// ===================================
-
-document.querySelectorAll('a[href^="#"]').forEach((link) => {
-    link.addEventListener("click", (e) => {
-        const target = document.querySelector(link.getAttribute("href"));
-
-        if (target) {
-            e.preventDefault();
-            target.scrollIntoView({
-                behavior: "smooth"
-            });
-        }
-    });
 });
